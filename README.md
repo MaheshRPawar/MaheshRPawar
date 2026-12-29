@@ -10,7 +10,7 @@
 
 ### About
 
-I'm a B.Tech Computer Science student. Most of what I learn comes from building projects, making mistakes, and fixing them. Right now, I'm learning Java, DSA, and full-stack development by working on real projects.
+I'm a B.Tech Computer Science student. Most of what I learn comes from building projects, making mistakes, and fixing them. Right now, I'm learning Java, DSA, and AI-powered full-stack development by working on real projects.
 
 <br/>
 
@@ -18,6 +18,7 @@ I'm a B.Tech Computer Science student. Most of what I learn comes from building 
 
 - Learning Java and DSA every day
 - Building full-stack projects with the MERN stack
+- Learning how to build AI-powered web apps
 - Learning Spring Boot and Java Full Stack
 - Exploring Python and SQL for data engineering
 - Reading about AI/ML whenever I get some free time
@@ -53,6 +54,7 @@ I'm a B.Tech Computer Science student. Most of what I learn comes from building 
 
 - Getting better at Java and DSA
 - Building better MERN and Spring Boot projects
+- Adding AI features to my web projects
 - Improving my Python and SQL skills
 - Making my first open-source contributions
 
